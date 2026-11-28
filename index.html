@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sales-velocity-dotnet | OneGTMLab</title>
+<meta name="description" content="Sales velocity calculator for B2B teams: .NET library and salesvelocity command with a what-if table of the four levers, MIT">
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#1b1f23}pre{background:#f6f8fa;padding:1rem;overflow:auto}code{background:#f6f8fa;padding:.1em .3em}table{border-collapse:collapse}td,th{border:1px solid #d0d7de;padding:.3rem .6rem}</style>
+</head><body>
+<main>
+<h1 dir="auto">sales-velocity-dotnet</h1>
+<p dir="auto">A small .NET library and command-line tool that works out <a href="https://www.onegtmlab.dev/glossary/sales-cycle">sales velocity</a><br>
+(revenue per day) from four numbers, then shows which lever moves it most. Offline, no dependencies.<br>
+Built by <a href="https://www.onegtmlab.dev/glossary/sales-cycle">OneGTMLab</a> (GTM engineering for B2B teams).</p>
+<p dir="auto">velocity = opportunities x win rate x average deal / sales cycle (days)</p>
+<h2 dir="auto">Install</h2>
+<div class="highlight highlight-source-shell" dir="auto"><pre class="notranslate">dotnet tool install -g OneGTMLab.SalesVelocity     <span class="pl-c"><span class="pl-c">#</span> command: salesvelocity</span>
+dotnet add package OneGTMLab.SalesVelocity          <span class="pl-c"><span class="pl-c">#</span> use Velocity.PerDay / Velocity.WhatIf from code</span></pre></div>
+<h2 dir="auto">Use</h2>
+<div class="highlight highlight-source-shell" dir="auto"><pre class="notranslate">salesvelocity --opps 40 --win-rate 0.25 --deal 18000 --cycle 60
+<span class="pl-c"><span class="pl-c">#</span> sales velocity 3000.00 per day (90000 per 30 days)</span>
+<span class="pl-c"><span class="pl-c">#</span>   shorter cycle            3333.33  +11.1%</span>
+<span class="pl-c"><span class="pl-c">#</span>   more opportunities       3300.00  +10.0%</span>
+<span class="pl-c"><span class="pl-c">#</span>   ...</span></pre></div>
+<p dir="auto">The what-if table improves each lever alone by 10 percent (change it with <code class="notranslate">--pct</code>). A shorter cycle gains slightly more<br>
+than the other three because it divides. See the <a href="https://www.onegtmlab.dev/glossary/sales-cycle">sales cycle glossary entry</a>.</p>
+<h2 dir="auto">Test</h2>
+<div class="highlight highlight-source-shell" dir="auto"><pre class="notranslate">dotnet run --project tests</pre></div>
+</main>
+<footer><p>Source: <a href="https://github.com/jaizendra-netizen/sales-velocity-dotnet">github.com/jaizendra-netizen/sales-velocity-dotnet</a>. Maintained by <a href="https://www.onegtmlab.dev">OneGTMLab</a>.</p></footer>
+</body></html>

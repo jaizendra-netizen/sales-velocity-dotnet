@@ -1,0 +1,10 @@
+{
+  "name": "sales-velocity-dotnet",
+  "description": "Sales velocity calculator for B2B teams: .NET library and salesvelocity command with a what-if table of the four levers, MIT",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
