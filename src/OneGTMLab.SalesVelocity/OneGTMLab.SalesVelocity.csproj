@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RollForward>Major</RollForward>
+    <Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>salesvelocity</ToolCommandName>
+    <PackageId>OneGTMLab.SalesVelocity</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>OneGTMLab</Authors>
+    <Company>OneGTMLab</Company>
+    <Description>Sales velocity calculator for B2B teams: opportunities x win rate x average deal / sales cycle days, with a what-if table that shows which lever (more deals, higher win rate, bigger deals, shorter cycle) moves revenue per day most. .NET library and the salesvelocity command.</Description>
+    <PackageTags>sales-velocity;sales-cycle;pipeline;b2b;gtm;onegtmlab</PackageTags>
+    <PackageProjectUrl>https://www.onegtmlab.dev/glossary/sales-cycle</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/jaizendra-netizen/sales-velocity-dotnet</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Copyright>Copyright (c) 2026 OneGTMLab</Copyright>
+  </PropertyGroup>
+  <ItemGroup><None Include="..\..\README.md" Pack="true" PackagePath="\" /></ItemGroup>
+</Project>
